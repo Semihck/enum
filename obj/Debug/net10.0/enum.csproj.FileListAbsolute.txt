@@ -1,0 +1,14 @@
+/Users/semihkartal/Desktop/denemler/enum/bin/Debug/net10.0/enum
+/Users/semihkartal/Desktop/denemler/enum/bin/Debug/net10.0/enum.deps.json
+/Users/semihkartal/Desktop/denemler/enum/bin/Debug/net10.0/enum.runtimeconfig.json
+/Users/semihkartal/Desktop/denemler/enum/bin/Debug/net10.0/enum.dll
+/Users/semihkartal/Desktop/denemler/enum/bin/Debug/net10.0/enum.pdb
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.GeneratedMSBuildEditorConfig.editorconfig
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.AssemblyInfoInputs.cache
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.AssemblyInfo.cs
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.csproj.CoreCompileInputs.cache
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.dll
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/refint/enum.dll
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.pdb
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/enum.genruntimeconfig.cache
+/Users/semihkartal/Desktop/denemler/enum/obj/Debug/net10.0/ref/enum.dll
